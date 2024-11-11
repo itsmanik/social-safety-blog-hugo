@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Social Media Safety Blog"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Posts about fake accounts, plus tools to check suspicious ones."
